@@ -5,7 +5,6 @@ The trope module `Trope` is a function with additional properties.
 * [`Trope.define()`](#define) - verbose Trope definition
 * [`Trope.interpret()`](#interpret) - interprets arguments to build definition
 * [`Trope.Trope`](#trope-constructor) - Trope object constructor
-<!--* [`Trope.set()`](#section-trope-set) - extends Trope-->
 
 --------------------------------
 <a id="trope"></a>
@@ -189,10 +188,3 @@ new Trope.Trope(definitionObject);
 Using an actual Trope object like this is only useful when extending or testing Trope. [`Trope.define()`](#define) is descriptive enough to handle most needs.
 <br/>
 *Note: `(new Trope.Trope(definitionObject)).getConstructor()` is equivalent to `Trope.define(definitionObject)`.*
-
-<!--
-
---------------------------------
-<a id="section-trope-set"></a>
-### `Trope.set()`
--->
